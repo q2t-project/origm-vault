@@ -1,5 +1,14 @@
 # Origm Vault – 構造を折り、意味を立ち上げる記述システム
 
+> [!IMPORTANT]
+> **開発終了 / Discontinued（2026-12-30）**
+>
+> Origm は2025年7月に実施した構造記述言語の実験的プロジェクトです。開発は終了しており、本リポジトリは研究・開発履歴として保存します。当時の概念・理論的主張は、現行の3DSLの見解や仕様を代表するものではありません。新規開発・保守・サポートは行いません。
+>
+> Origm is a discontinued experimental project from July 2025. This repository is retained as a historical research and development record; its concepts and claims do not represent the current 3DSL project. No further development, maintenance, or support is planned.
+
+以下は当時の構想・実装内容の記録です。
+
 Origm（オリグム）は、「構造がどこにあるのか？」という問い──  
 すなわち、構造は世界の側にあるのか、それとも認識の行為によって生成されるのか──  
 という古典的な対立を、“折り目（fold）”という単位で折り合わせる実践的記述体系です。
@@ -23,9 +32,7 @@ Origm（オリグム）は、「構造がどこにあるのか？」という問
 
 ---
 
-## 🧭 ダッシュボードでできること
-
-[📄 Dashboardページへ移動](https://q2t-project.github.io/origm-vault/views/dashboard/index.html)
+## 🧭 旧ダッシュボードの機能（記録）
 
 - 推薦テンプレのUI選択とQuickAdd連携  
 - fold_macro構造への変換スニペット  
@@ -53,14 +60,6 @@ Origm（オリグム）は、「構造がどこにあるのか？」という問
 
 ---
 
-## ✨ プロジェクトへの参加・連携
+## 研究・開発履歴の保存
 
-Origm Vault の目的は、テンプレ構造の **持続的進化** と **再利用のための設計共有**です。  
-構造記述テンプレートに関心のある方、UI連携や構造分類の実装に協力いただける方は、IssueやDiscussionを通じてご連絡ください。
-
----
-
-## 🔗 公開リンク
-
-- 📂 [構造評価ダッシュボード](https://q2t-project.github.io/origm-vault/views/dashboard/index.html)
-- 📂 [システム構造図（UML一覧）](https://q2t-project.github.io/origm-vault/uml/)
+当時のソースコード、テンプレート、可視化素材およびコミット履歴を保存します。旧ダッシュボードとUML一覧への公開リンクは撤去しました。
